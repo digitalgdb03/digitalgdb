@@ -85,11 +85,9 @@
 
 <script>
 import { mapGetters, mapState } from 'vuex'
+import { getStoredDarkMode, saveDarkMode } from '~/services/darkMode'
 
-let darkMode = 'false'
-if (typeof Storage !== 'undefined') { // eslint-disable-line
-  darkMode = localStorage.getItem('luxiDarkMode') || 'false'
-}
+const darkMode = getStoredDarkMode()
 
 export default {
   props: {
@@ -113,7 +111,7 @@ export default {
       this.$i18n.setLocale(val)
     },
     setDark: function() {
-      localStorage.setItem('luxiDarkMode', this.dark)
+      saveDarkMode(this.dark)
       this.$vuetify.theme.dark = this.dark
     },
     setDirection: function() {

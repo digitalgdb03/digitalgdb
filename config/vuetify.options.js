@@ -1,6 +1,16 @@
+/*
+** Modo oscuro guardado (oscuro por defecto). Misma lógica que services/darkMode.js,
+** escrita aquí porque @nuxtjs/vuetify copia este archivo a node_modules/.cache
+** y desde ahí no se pueden importar archivos del proyecto.
+** No usar `typeof Storage`: Node 22+ lo define pero no tiene localStorage.
+*/
 let darkMode = 'true'
-if (typeof Storage !== 'undefined') { // eslint-disable-line
-  darkMode = localStorage.getItem('luxiDarkMode') || 'true'
+try {
+  if (typeof window !== 'undefined' && window.localStorage) {
+    darkMode = window.localStorage.getItem('luxiDarkMode') || 'true'
+  }
+} catch (e) {
+  // Almacenamiento bloqueado: se queda el valor por defecto
 }
 
 /*

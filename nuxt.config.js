@@ -7,6 +7,10 @@ import brand from './static/text/brand'
 
 module.exports = {
   /*
+  ** Sitio estático (nuxt generate -> dist/), así se publica en Vercel
+  */
+  target: 'static',
+  /*
   ** Headers of the page
   */
   head: {
