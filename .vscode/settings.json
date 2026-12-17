@@ -1,0 +1,27 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#604520",
+        "activityBar.foreground": "#ffffff",
+        "activityBar.activeBackground": "#926931",
+        "activityBar.inactiveForeground": "#f4eadd",
+        "activityBar.activeBorder": "#dfc4a0",
+        "activityBarBadge.background": "#d2ad79",
+        "activityBarBadge.foreground": "#ffffff",
+        "titleBar.activeBackground": "#322411",
+        "titleBar.activeForeground": "#ffffff",
+        "titleBar.inactiveBackground": "#130e06",
+        "titleBar.inactiveForeground": "#dfc4a0",
+        "statusBar.background": "#604520",
+        "statusBar.foreground": "#ffffff",
+        "statusBar.debuggingBackground": "#5b6020",
+        "statusBar.debuggingForeground": "#ffffff",
+        "statusBarItem.hoverBackground": "#996e33",
+        "sideBar.background": "#342d23",
+        "sideBar.foreground": "#f9f3ec",
+        "sideBar.border": "#271c0d",
+        "sideBarTitle.foreground": "#ffffff",
+        "sideBarSectionHeader.background": "#4d371a",
+        "sideBarSectionHeader.foreground": "#f9f3ec"
+    },
+    "colorbar.currentColor": "auto:gdb_portafolio"
+}

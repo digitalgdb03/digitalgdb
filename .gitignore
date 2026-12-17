@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Build de Nuxt
+.nuxt/
+dist/
+.output/
+
+# Variables de entorno
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor / sistema
+.DS_Store
+Thumbs.db
+.qodo/

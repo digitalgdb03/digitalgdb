@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html {{ HTML_ATTRS }}>
+  <head {{ HEAD_ATTRS }}>
+    {{ HEAD }}
+  </head>
+  <body {{ BODY_ATTRS }}>
+    <div
+      id="preloader"
+      style="
+        position: fixed;
+        z-index: 10000;
+        background: #0B1120;
+        width: 100%;
+        height: 100%;
+      "
+    >
+      <script>
+        // Fondo de la pantalla de carga según el modo guardado (oscuro por defecto)
+        try {
+          if (localStorage.getItem('luxiDarkMode') === 'false') {
+            document.getElementById('preloader').style.background = '#FFFFFF'
+          }
+        } catch (e) {}
+      </script>
+      <img
+        style="
+          opacity: 0.5;
+          position: absolute;
+          top: calc(50% - 50px);
+          left: calc(50% - 50px);
+        "
+        src="/images/loading.gif"
+        alt="loading"
+      />
+    </div>
+    <div id="app_main" class="violet">
+      {{ APP }}
+    </div>
+  </body>
+</html>
